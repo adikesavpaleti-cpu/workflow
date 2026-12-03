@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow – Smart To-Do List Application",
+  "description": "A smart task management web application helping students organize daily activities, manage assignments, set deadlines, and track completion progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
